@@ -1,4 +1,4 @@
-# Boutique Julio 
+# Boutique Julio 👗
 
 Sistema de escritorio para la gestión de una boutique, desarrollado en **Java (Swing)** con **NetBeans** y base de datos **MySQL**.
 
@@ -12,6 +12,23 @@ Proyecto final del curso de Programación.
 - **Administración de proveedores**: empresa, tipo, teléfono, correo y dirección
 - **Gestión de usuarios**
 - Ventana principal (MDI) con menús para cada módulo
+
+## Capturas
+
+<p align="center">
+  <img src="capturas/productos.png" alt="Mantenimiento de productos" width="100%">
+</p>
+
+<table>
+  <tr>
+    <td width="35%"><img src="capturas/login.png" alt="Inicio de sesión"></td>
+    <td><img src="capturas/proveedores.png" alt="Mantenimiento de proveedores"></td>
+  </tr>
+  <tr>
+    <td align="center">Inicio de sesión</td>
+    <td align="center">Mantenimiento de proveedores</td>
+  </tr>
+</table>
 
 ## Tecnologías
 
