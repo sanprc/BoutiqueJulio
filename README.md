@@ -1,4 +1,4 @@
-# Boutique Julio 👗
+# Boutique Julio 
 
 Sistema de escritorio para la gestión de una boutique, desarrollado en **Java (Swing)** con **NetBeans** y base de datos **MySQL**.
 
